@@ -16,9 +16,7 @@ function activate(context) {
     }));
 }
 function getWebviewContent(indexHtml, webview) {
-    // A simple approach: read the index.html file and replace paths. But reading file sync is omitted here for brevity.
-    // For a robust extension, read the built index.html and rewrite asset URLs to webview URIs.
+    
     return `<!doctype html><html><body><h3>Traycer Lite</h3><p>Please build the frontend and place the dist folder next to the extension before running.</p></body></html>`;
 }
 function deactivate() { }
-//# sourceMappingURL=extension.js.map

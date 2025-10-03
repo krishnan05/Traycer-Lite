@@ -3,7 +3,11 @@
   --card: #0b1220;
   --muted: #9aa4b2;
   --accent: #7dd3fc;
-  --text: #e6eef6; /* new unified text color */
+  --text: #e6eef6; 
+  --substep-bg: #1a2a3a;
+  --suggestion-bg: #1b2739;
+  --summary-bg: #1c293c;
+  --button-hover: #7dd3fc33;
 }
 
 body {
@@ -65,6 +69,11 @@ button {
   border-radius: 6px;
   cursor: pointer;
   color: var(--text);
+  transition: background 0.2s, color 0.2s;
+}
+
+button:hover {
+  background: var(--button-hover);
 }
 
 .plan-list {
@@ -98,7 +107,48 @@ button {
 
 .step-actions {
   display: flex;
+  flex-wrap: wrap;
   gap: 6px;
+  margin-top: 6px;
+}
+
+.substeps, .suggestion, .artifact-summary {
+  margin: 6px 0 8px 0;
+  padding: 6px 8px;
+  border-radius: 6px;
+}
+
+.substeps {
+  background: var(--substep-bg);
+  list-style: disc;
+  padding-left: 20px;
+}
+
+.substeps li {
+  margin-bottom: 4px;
+}
+
+.suggestion {
+  background: var(--suggestion-bg);
+}
+
+.artifact-summary {
+  background: var(--summary-bg);
+}
+
+.toggle-button {
+  margin: 4px 0;
+  font-size: 12px;
+  padding: 4px 6px;
+  border: 1px solid var(--accent);
+  border-radius: 4px;
+  color: var(--accent);
+  background: transparent;
+  cursor: pointer;
+}
+
+.toggle-button:hover {
+  background: var(--button-hover);
 }
 
 .artifact pre {
