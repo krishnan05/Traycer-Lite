@@ -1,0 +1,20 @@
+{"name":"traycer-lite-vscode",
+  "displayName":"Traycer Lite",
+  "publisher":"your-name",
+  "version":"0.0.1",
+  "engines":{"vscode":"^1.80.0"},
+  "activationEvents":["onCommand:traycerLite.open"],
+  "main":"./dist/extension.js",
+  "scripts":{
+    "build":"tsc -p .",
+    "watch":"tsc -w -p .",
+    "prepublish":"npm run build",
+    "package": "vsce package"
+  },
+  "devDependencies":{
+    "@types/node":"^24.6.2",
+    "@types/vscode":"^1.79.0",
+    "typescript":"^5.0.0",
+    "vsce":"^2.15.0"
+    }
+  }
